@@ -1,0 +1,7 @@
+.env
+.git
+*.log
+deployments/
+docs/
+README.md
+TODO.md
